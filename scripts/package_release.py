@@ -12,6 +12,7 @@ def main():
         Path("start.bat"),
         Path("start.command"),
         Path("document/START_HERE.md"),
+        Path("document/WEB_CHAT_GUIDE.md"),
         Path("scripts/init_project.py"),
         Path("scripts/package_release.py"),
         Path("tests/test_setup.py"),
