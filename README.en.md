@@ -3,7 +3,9 @@
 An orchestration kit that lets you coordinate multiple roles (Planner, Designer, Architect, Developer, QA, etc.) from a single **PM** chat, while tracking progress live in the **PM chat** and a **local web dashboard**.
 
 - **Supported OS**: macOS · Windows
-- **Prerequisites**: **Git**, **Python 3.9+** (no extra Python packages required)
+- **Required Environment** *(must be installed on your computer — not bundled inside AI tools)*:
+  - **Git**: Required to clone the repository (verify with `git --version`)
+  - **Python 3.9+**: Required to run the orchestrator and web dashboard (verify with `python3 --version` or `python --version` on Windows; check `Add python.exe to PATH` during Windows setup; no extra `pip` packages needed)
 
 [한국어 문서](README.md)
 

@@ -3,7 +3,9 @@
 AI 채팅창 하나(**PM**)에서 여러 역할을 조합해 작업을 진행하고, 진행 상황을 **PM 채팅창**과 **웹 대시보드**로 확인하는 오케스트레이션 도구입니다.
 
 - **지원 OS**: macOS · Windows
-- **필수 환경**: **Git**, **Python 3.9 이상** (별도 Python 패키지 설치 불필요)
+- **필수 실행 조건** *(사용자 PC에 직접 설치 필요 — AI 툴에 내장되어 있지 않음)*:
+  - **Git**: 코드 다운로드(`git clone`)에 필요 (`git --version`으로 확인)
+  - **Python 3.9 이상**: 오케스트레이션 및 웹 대시보드 실행에 필요 (`python3 --version` 또는 Windows `python --version`으로 확인, Windows 설치 시 `Add python.exe to PATH` 체크 권장, 별도 `pip` 패키지 설치 불필요)
 
 [English Documentation](README.en.md)
 

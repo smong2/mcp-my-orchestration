@@ -1,6 +1,11 @@
 # Getting Started
 
-Follow these simple steps to start orchestrating your project. (Prerequisites: **Git**, **Python 3.9+**)
+Follow these simple steps to start orchestrating your project.
+
+## Prerequisites (Must Be Installed on Your PC)
+AI tools (Antigravity, Claude Code, Codex, etc.) do not bundle Python internally, so both tools below must be installed on your computer:
+- **Git**: Verify with `git --version`
+- **Python 3.9+**: Verify with `python3 --version` (`python --version` on Windows; check `Add python.exe to PATH` during Windows setup; no extra `pip` packages required)
 
 [한국어 안내](START_HERE.md)
 

@@ -1,6 +1,11 @@
 # 시작하기
 
-처음 사용하는 분도 아래 단계만 따라 하면 바로 오케스트레이션을 시작할 수 있습니다. (필수 환경: **Git**, **Python 3.9 이상**)
+처음 사용하는 분도 아래 단계만 따라 하면 바로 오케스트레이션을 시작할 수 있습니다.
+
+## 사전 실행 조건 (사용자 PC 설치 필요)
+AI 툴(Antigravity, Claude Code, Codex 등)은 Python을 자체 내장하지 않으므로 아래 두 가지가 사용자 PC에 설치되어 있어야 합니다.
+- **Git**: `git --version`으로 설치 확인
+- **Python 3.9 이상**: `python3 --version` (Windows: `python --version`)으로 확인 *(Windows 설치 시 `Add python.exe to PATH` 체크 권장, 별도 `pip` 설치 불필요)*
 
 ## 1. 작업 폴더에 도구 넣고 시작하기
 작업을 원하는 폴더에 이 도구 파일들을 옮긴(또는 그 폴더 안에서 `git clone`한) 다음 시작합니다.
