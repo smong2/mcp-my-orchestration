@@ -9,7 +9,7 @@ AI 채팅창 하나(**PM**)에서 여러 역할을 조합해 작업을 진행하
 ### 1. 작업할 폴더에 코드 넣기
 ```sh
 cd /원하는/작업/폴더
-git clone https://github.com/smong2/mcp-orchestration.git .
+git clone https://github.com/smong2/mcp-my-orchestration.git .
 ```
 *(또는 받은 파일들을 작업 폴더에 그대로 옮기세요.)*
 
@@ -32,3 +32,7 @@ AI가 알아서 설정·대시보드 실행까지 마치고 PM 역할을 시작�
 - [상세 사용 가이드 (역할·성격·대시보드·종료 방법)](document/START_HERE.md)
 - [웹 채팅 연동 및 PM으로 사용하는 방법](document/WEB_CHAT_GUIDE.md)
 - [IT 직무 15종 샘플](templates/presets/it_roles.json) · [표준 산출물 문서 양식](templates/presets/deliverable_templates.md)
+
+---
+
+Provided by **mong studio**.
