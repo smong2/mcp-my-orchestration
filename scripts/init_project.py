@@ -21,7 +21,7 @@ spec = importlib.util.spec_from_file_location("flow_template", TEMPLATES / "flow
 flow = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(flow)
 CONTROL = flow.CONTROL
-KIT_VERSION = "1.10.2"
+KIT_VERSION = "1.10.3"
 
 
 def read_template(name):
