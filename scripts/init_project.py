@@ -21,7 +21,7 @@ spec = importlib.util.spec_from_file_location("flow_template", TEMPLATES / "flow
 flow = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(flow)
 CONTROL = flow.CONTROL
-KIT_VERSION = "1.10.1"
+KIT_VERSION = "1.10.2"
 
 
 def read_template(name):
@@ -110,8 +110,6 @@ def initialize(root, project_type, roles=None, on_failure=None, debugger_cli=Non
         raise ValueError("지원하는 작업 유형을 선택하세요: " + ", ".join(flow.PROJECT_TYPES))
     if debugger_cli not in (None, "claude") or (debugger_cli and not on_failure):
         raise ValueError("디버거 CLI를 지정하려면 오류 인계용 디버거가 필요합니다.")
-    if root == KIT_ROOT or KIT_ROOT.is_relative_to(root):
-        raise ValueError("도구 보관소 대신 별도 프로젝트 폴더를 선택하세요.")
     if root.exists() and not root.is_dir():
         raise ValueError("프로젝트 경로가 디렉터리가 아닙니다.")
     pubspec, package = (root / "pubspec.yaml").is_file(), (root / "package.json").is_file()
@@ -527,14 +525,21 @@ def launch_project(root):
     return True
 
 
-def menu(background=False):
+def menu(background=False, project=None):
     # Importing readline activates Unicode-aware editing for input() on a TTY.
     if sys.stdin.isatty() and sys.stdout.isatty():
         try:
             import readline  # noqa: F401
         except ImportError:
             pass
-    root = confirm_project_root(allow_create=True)
+    if project is not None:
+        root = project.expanduser().resolve()
+        if root.exists() and not root.is_dir():
+            raise ValueError("프로젝트 경로가 디렉터리가 아닙니다.")
+        root.mkdir(parents=True, exist_ok=True)
+        print(f"대상 프로젝트 폴더: {root}")
+    else:
+        root = confirm_project_root(allow_create=True)
     if launch_project(root) and (background or (sys.stdin.isatty() and sys.stdout.isatty())):
         if start_background(root):
             print("오케스트레이션이 백그라운드에서 실행됩니다.")
@@ -567,11 +572,12 @@ def main(argv=None):
     run.add_argument("project", type=Path)
     menu_parser = commands.add_parser("menu", help="대화형 시작 메뉴")
     menu_parser.add_argument("--background", action="store_true", help="설정 후 백그라운드 연결 시작")
+    menu_parser.add_argument("--project", type=Path, help="질문 없이 바로 실행할 프로젝트 폴더")
     commands.add_parser("list", help="실행 중인 백그라운드 연결의 상세 정보 및 종료")
     args = parser.parse_args(argv)
     try:
         if args.command == "menu":
-            return menu(args.background)
+            return menu(args.background, args.project)
         if args.command == "list":
             return connection_menu()
         if args.command == "run":

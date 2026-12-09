@@ -1,6 +1,7 @@
 @echo off
 setlocal
 chcp 65001 >nul
+set "LAUNCH_DIR=%CD%"
 cd /d "%~dp0"
 
 set "PY_CMD="
@@ -15,7 +16,7 @@ if not defined PY_CMD (
 )
 
 if "%~1"=="" (
-  %PY_CMD% scripts\init_project.py menu --background
+  %PY_CMD% scripts\init_project.py menu --background --project "%LAUNCH_DIR%"
   goto :done
 )
 if /I "%~1"=="-list" goto :list
@@ -24,15 +25,15 @@ if /I "%~1"=="list" goto :list
 if /I "%~1"=="-h" goto :help
 if /I "%~1"=="--help" goto :help
 
-echo 사용법: start.bat [-list] 1>&2
-exit /b 2
+%PY_CMD% scripts\init_project.py menu --background --project "%~1"
+goto :done
 
 :list
 %PY_CMD% scripts\init_project.py list
 goto :done
 
 :help
-echo 사용법: start.bat [-list]
+echo 사용법: start.bat [-list ^| 프로젝트경로]
 exit /b 0
 
 :done

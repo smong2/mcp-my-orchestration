@@ -6,13 +6,16 @@ AI 채팅창 하나(**PM**)만 연결하면 기획자·디자이너·개발자·
 
 ## 딱 3단계로 시작하기
 
-### 1단계. 코드 받기
+### 1단계. 원하는 작업 폴더에 코드 넣기
+작업을 진행할 폴더로 이동한 뒤 코드를 받거나, 받은 도구 파일들을 작업할 폴더 안에 그대로 옮깁니다.
 ```sh
-git clone https://github.com/smong2/mcp-orchestration.git
-cd mcp-orchestration
+cd /원하는/작업/폴더
+git clone https://github.com/smong2/mcp-orchestration.git .
 ```
+*(이미 다른 파일이 있는 폴더에 넣을 때는 `mcp-orchestration`을 다른 곳에 받은 뒤 파일들을 작업 폴더로 옮기거나, 작업 폴더 안에서 `zsh ./mcp-orchestration/start.command`처럼 실행하면 됩니다.)*
 
-### 2단계. 실행기 켜고 사용할 폴더 선택하기
+### 2단계. 실행기 켜기 (경로 입력 불필요)
+작업 폴더 안에서 바로 실행합니다. CLI에서 경로를 묻지 않고 현재 폴더에 자동으로 설치·실행됩니다.
 - **macOS**:
   ```sh
   zsh ./start.command
@@ -22,8 +25,8 @@ cd mcp-orchestration
   start.bat
   ```
 
-실행 후 **작업을 진행할 프로젝트 폴더 경로**를 입력하고 `y`를 누르면:
-1. 프로젝트 안에 `.ai_orchestrator/` 설정이 준비됩니다.
+실행하면:
+1. 현재 폴더 안에 `.ai_orchestrator/` 설정이 자동으로 준비됩니다.
 2. 백그라운드 연결과 **진행 대시보드(`http://127.0.0.1:...`)**가 자동으로 켜집니다.
 3. 화면에 **PM 시작 문구 한 줄**이 표시됩니다.
 

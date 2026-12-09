@@ -664,7 +664,7 @@ else:
 
         self.addCleanup(clean_up)
         for root in projects:
-            result = command([], f"{root}\ny\n")
+            result = command([str(root)], "")
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertIn("오케스트레이션이 백그라운드에서 실행됩니다.", result.stdout)
             self.assertIn("start.command -list", result.stdout)
@@ -688,7 +688,7 @@ else:
         self.assertIn("프로젝트 유형: 일반", detail.stdout)
         self.assertIn("연결 로그:", detail.stdout)
 
-        duplicate = command([], f"{self.root}\ny\n")
+        duplicate = command([str(self.root)], "")
         self.assertIn("이미 실행 중입니다.", duplicate.stdout)
         self.assertEqual(read_bridge(self.root)["pid"], first_pid)
 
