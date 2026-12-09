@@ -1,6 +1,9 @@
 # MCP Orchestration (OC Kit)
 
-AI 채팅창 하나(**PM**)에서 여러 역할을 조합해 작업을 진행하고, 진행 상황을 **PM 채팅창**과 **웹 대시보드**로 확인하는 오케스트레이션 도구입니다. (macOS · Windows 지원, Python 3.9 이상)
+AI 채팅창 하나(**PM**)에서 여러 역할을 조합해 작업을 진행하고, 진행 상황을 **PM 채팅창**과 **웹 대시보드**로 확인하는 오케스트레이션 도구입니다.
+
+- **지원 OS**: macOS · Windows
+- **필수 환경**: **Git**, **Python 3.9 이상** (별도 Python 패키지 설치 불필요)
 
 [English Documentation](README.en.md)
 

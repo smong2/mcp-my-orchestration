@@ -1,6 +1,6 @@
 # Getting Started
 
-Follow these simple steps to start orchestrating your project. (Python 3.9+ required)
+Follow these simple steps to start orchestrating your project. (Prerequisites: **Git**, **Python 3.9+**)
 
 [한국어 안내](START_HERE.md)
 

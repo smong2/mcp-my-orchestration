@@ -1,6 +1,9 @@
 # MCP Orchestration (OC Kit)
 
-An orchestration kit that lets you coordinate multiple roles (Planner, Designer, Architect, Developer, QA, etc.) from a single **PM** chat, while tracking progress live in the **PM chat** and a **local web dashboard**. (macOS & Windows supported, Python 3.9+)
+An orchestration kit that lets you coordinate multiple roles (Planner, Designer, Architect, Developer, QA, etc.) from a single **PM** chat, while tracking progress live in the **PM chat** and a **local web dashboard**.
+
+- **Supported OS**: macOS · Windows
+- **Prerequisites**: **Git**, **Python 3.9+** (no extra Python packages required)
 
 [한국어 문서](README.md)
 
