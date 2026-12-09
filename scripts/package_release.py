@@ -8,6 +8,7 @@ from init_project import KIT_ROOT, KIT_VERSION, flow
 
 def main():
     files = [
+        Path("AGENTS.md"),
         Path("README.md"),
         Path("start.bat"),
         Path("start.command"),

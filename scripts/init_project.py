@@ -140,8 +140,10 @@ def initialize(root, project_type, roles=None, on_failure=None, debugger_cli=Non
         for path, content in list(planned.items()):
             if path == Path("AGENTS.md") or path.parent == CONTROL / "roles" or path == CONTROL / "common.md":
                 target = safe_destination(root, path)
-                if target.exists() and target.read_text(encoding="utf-8") != content:
-                    planned[CONTROL / "proposed" / path.name] = content
+                if target.exists():
+                    existing_text = target.read_text(encoding="utf-8")
+                    if existing_text != content and "# MCP Orchestration (OC Kit)" not in existing_text:
+                        planned[CONTROL / "proposed" / path.name] = content
     if any(path.parent == CONTROL / "proposed" for path in planned) or flow.pending_merges(root):
         planned[CONTROL / "prompts/merge.md"] = build_prompt("merge", root, project_type, roles)
 
