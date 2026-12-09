@@ -21,7 +21,7 @@
 
 ## PM을 웹 채팅으로 사용할 때 (비추천)
 
-> 가능하면 Antigravity 또는 Codex를 PM으로 사용하는 것을 권장합니다.
+> 가능하면 **로컬 AI 에이전트(Antigravity, Claude Code, Codex CLI 등)**를 PM으로 사용하는 것을 권장합니다.
 
 1. **시작 전 준비**
    PM으로 쓸 웹 채팅에 **[local-access MCP](https://github.com/smong2/mcp-local-access)**를 먼저 연결해 둡니다.

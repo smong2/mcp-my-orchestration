@@ -9,11 +9,15 @@ from init_project import KIT_ROOT, KIT_VERSION, flow
 def main():
     files = [
         Path("AGENTS.md"),
+        Path("CLAUDE.md"),
         Path("README.md"),
+        Path("README.en.md"),
         Path("start.bat"),
         Path("start.command"),
         Path("document/START_HERE.md"),
+        Path("document/START_HERE.en.md"),
         Path("document/WEB_CHAT_GUIDE.md"),
+        Path("document/WEB_CHAT_GUIDE.en.md"),
         Path("scripts/init_project.py"),
         Path("scripts/package_release.py"),
         Path("tests/test_setup.py"),
